@@ -1,0 +1,24 @@
+.env
+.venv
+
+# Node
+node_modules/
+server/package-lock.json
+
+# Maven build output
+server/target/
+
+# Python cache
+__pycache__/
+
+# Runtime state files in scripts/
+scripts/lastTimeSaved.txt
+scripts/offset.txt
+scripts/offset-eu.txt
+
+# Database and SQL files
+*.sql
+*.db
+
+# Kubernetes secrets and deployment config
+k8s/

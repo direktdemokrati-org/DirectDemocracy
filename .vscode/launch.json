@@ -1,0 +1,49 @@
+{
+  "configurations": [
+    {
+      "cwd": "${workspaceFolder}/server",
+      "name": "Run App",
+      "mainClass": "com.direkt_company.app.App",
+      "vmArgs": [
+        "-javaagent:${env:USERPROFILE}\\.m2\\repository\\io\\ebean\\ebean-agent\\15.12.0\\ebean-agent-15.12.0.jar"
+      ],
+      "type": "java",
+      "request": "launch",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "cwd": "${workspaceFolder}/server",
+      "name": "Run App (linux)",
+      "mainClass": "com.direkt_company.app.App",
+      "vmArgs": [
+        "-javaagent:${env:HOME}/.m2/repository/io/ebean/ebean-agent/15.12.0/ebean-agent-15.12.0.jar"
+      ],
+      "type": "java",
+      "request": "launch",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "cwd": "${workspaceFolder}/server",
+      "type": "java",
+      "name": "Generate migrations",
+      "request": "launch",
+      "mainClass": "main.GenerateDbMigration",
+      "vmArgs": [
+        "-javaagent:${env:USERPROFILE}\\.m2\\repository\\io\\ebean\\ebean-agent\\15.12.0\\ebean-agent-15.12.0.jar"
+      ],
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "cwd": "${workspaceFolder}/server",
+      "type": "java",
+      "name": "Generate migrations (linux)",
+      "request": "launch",
+      "mainClass": "main.GenerateDbMigration",
+      "vmArgs": [
+        "-javaagent:${env:HOME}/.m2/repository/io/ebean/ebean-agent/15.12.0/ebean-agent-15.12.0.jar"
+      ],
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ],
+  "compounds": []
+}

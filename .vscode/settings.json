@@ -1,0 +1,16 @@
+{
+	"ebean.enhancement.enable": true,
+	"files.associations": {
+		"*.ftl": "html",
+		".env.example": "properties",
+		".env": "properties"
+	},
+	"java.configuration.updateBuildConfiguration": "interactive",
+	"java.compile.nullAnalysis.mode": "automatic",
+	"css.customData": [
+		".vscode/tailwind.json"
+	],
+	"[javascript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"recommendations": [
+		"antonlilleby.xp-freemarker-formatter",
+		"bradlc.vscode-tailwindcss",
+		"dcortes92.freemarker",
+		"redhat.java",
+		"redhat.vscode-xml",
+		"redhat.vscode-yaml",
+		"vscjava.vscode-java-debug",
+		"vscjava.vscode-java-dependency",
+		"vscjava.vscode-maven"
+	]
+}
